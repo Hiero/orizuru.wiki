@@ -6,8 +6,25 @@
 |---|---|
 | Deslizar para cima | abrir a gaveta |
 | Deslizar para baixo | abrir as notificações |
+| Tocar duas vezes em um lugar vazio | bloquear o celular, se você [ativou isso](#dois-toques-para-bloquear-opcional) |
 | Segurar um lugar vazio | mudar o papel de parede, a barra, a gaveta ou as configurações |
 | Deslizar a partir da alça, na borda | abrir a barra |
+
+### Favoritos (opcional)
+
+Até cinco apps podem ficar à espera na tela inicial. Abra **Apps na tela inicial** nas configurações e escolha quando mostrá-los:
+
+- **Nunca:** a tela inicial continua vazia. É assim que o Orizuru começa.
+- **Ao desbloquear:** eles aparecem quando você vê a tela inicial pela primeira vez depois de desbloquear, e somem após uns cinco segundos.
+- **Sempre:** eles ficam lá.
+
+Segure um deles para movê-lo, removê-lo ou abrir as informações do app. Eles ficam onde a gaveta abre, no mesmo lugar nas duas telas.
+
+### Dois toques para bloquear (opcional)
+
+Ative **Dois toques bloqueiam o celular** nas configurações. Isso precisa do [Porter](Configurar-o-Porter), porque o Android não deixa apps comuns fazerem isso sem pedir o seu PIN depois. Assim, a sua digital continua funcionando.
+
+Para acordar o celular com dois toques, procure essa opção nas configurações do próprio Android. Apps não conseguem fazer isso.
 
 ## Gaveta
 
@@ -16,7 +33,7 @@
 - **Segure um app sem mover** para ver as opções, como remover da gaveta, adicionar à barra ou desinstalar.
 - Puxe a gaveta para baixo para fechá-la.
 
-Escolha os apps nas configurações, em **Escolher apps**.
+Escolha os apps nas configurações, em **Escolher apps**. O botão no alto, à direita, alterna entre lista e blocos.
 
 ### Categorias
 
@@ -54,7 +71,7 @@ O sino abre as notificações. Para ver quantas são, você precisa da [versão 
 2. O Orizuru procura a parte importante e a enquadra nas suas telas. Se ele errar, arraste a prévia ou use dois dedos para ampliar.
 3. Toque em **Definir papel de parede**. Logo acima, você ainda pode mudar onde a imagem será usada.
 
-Em um dobrável você vê as duas telas e, abaixo delas, a imagem inteira, onde pode tocar no que mais importa. Se faltar uma, dobre ou desdobre o celular uma vez para o Orizuru conhecer o tamanho dela. Os dobráveis da Samsung guardam uma imagem para cada tela, então você pode ajustar cada uma. Nos outros, a tela externa mostra o meio da mesma imagem, e as duas se movem juntas.
+Em um dobrável você vê as duas telas e, abaixo delas, a imagem inteira, onde pode tocar no que mais importa. Se faltar uma, o seu celular não a informa aos apps enquanto ela está desligada. Dobre ou desdobre o celular uma vez, e o Orizuru aprende o tamanho dela. Os dobráveis da Samsung guardam uma imagem para cada tela, então você pode ajustar cada uma. Nos outros, a tela externa mostra o meio da mesma imagem, e as duas se movem juntas.
 
 As cores do Orizuru acompanham o papel de parede. O resto do celular mantém as cores dele.
 
@@ -62,8 +79,8 @@ As cores do Orizuru acompanham o papel de parede. O resto do celular mantém as 
 
 O Android não deixa apps comuns lerem esses valores. O Orizuru pode obtê-los pelo [Porter](https://github.com/d4rken-org/porter), um app separado:
 
-1. Instale o Porter e inicie-o, seguindo as instruções dele.
-2. Nas configurações do Orizuru, em **Leituras de CPU e GPU**, permita o Orizuru no Porter.
+1. Instale o Porter e inicie-o. [Configurar o Porter](Configurar-o-Porter) mostra cada passo.
+2. Nas configurações do Orizuru, em **Com o Porter (opcional)**, permita o Orizuru no Porter.
 3. Adicione **CPU**, **GPU** ou **Temperatura da CPU** à barra.
 
 Depois que o celular reinicia, pode ser preciso iniciar o Porter de novo. Até lá, esses itens mostram "–". A leitura da GPU precisa de um chip Qualcomm Snapdragon. Todo o resto funciona sem o Porter.
